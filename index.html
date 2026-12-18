@@ -1,21 +1,52 @@
 <!doctype html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" class="nojs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>康晟精密有限公司｜Kang Cheng Precision Co., Ltd.</title>
 <meta name="description" content="康晟精密有限公司，1990年成立於新北市樹林區，專業CNC線切割、鎢鋼成型研磨、專業成型研磨、3D雕刻加工、備料銑床加工、成型放電加工。">
+<link rel="canonical" href="https://www.kangcheng.com.tw/">
+<meta name="theme-color" content="#14202a">
+<link rel="preload" as="image" href="assets/img/wirecut.webp" type="image/webp" fetchpriority="high">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="康晟精密有限公司">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://www.kangcheng.com.tw/">
 <meta property="og:title" content="康晟精密有限公司 Kang Cheng Precision">
-<meta property="og:description" content="專業CNC線切割/鎢鋼成型研磨/專業成型研磨/3D雕刻加工/備料銑床加工/成型放電加工">
-<meta property="og:image" content="assets/img/storefront.jpg">
+<meta property="og:description" content="專業CNC線切割／鎢鋼成型研磨／專業成型研磨／3D雕刻加工／備料銑床加工／成型放電加工">
+<meta property="og:image" content="https://www.kangcheng.com.tw/assets/img/storefront.jpg">
+<meta property="og:image:width" content="1287">
+<meta property="og:image:height" content="971">
+<meta property="og:image:alt" content="康晟精密 廠房外觀">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "@id":"https://www.kangcheng.com.tw/#company",
+  "name":"康晟精密有限公司",
+  "alternateName":"Kang Cheng Precision Co., Ltd.",
+  "url":"https://www.kangcheng.com.tw/",
+  "logo":"https://www.kangcheng.com.tw/assets/img/logo.png",
+  "image":"https://www.kangcheng.com.tw/assets/img/storefront.jpg",
+  "description":"精密五金模具零件製造：CNC線切割、鎢鋼成型研磨、成型研磨、3D雕刻加工、備料銑床加工、成型放電加工。",
+  "foundingDate":"1990",
+  "telephone":"+886-2-2688-3747",
+  "faxNumber":"+886-2-2688-1794",
+  "email":"ch3747@ms48.hinet.net",
+  "address":{"@type":"PostalAddress","streetAddress":"三俊街90巷56弄23號","addressLocality":"樹林區","addressRegion":"新北市","addressCountry":"TW"},
+  "geo":{"@type":"GeoCoordinates","latitude":25.0140,"longitude":121.4138}
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<script>document.documentElement.className=document.documentElement.className.replace("nojs","js")</script>
 <style>
 :root{
-  --ink:#14202a; --steel:#3b4a55; --mute:#6b7882; --faint:#9aa6ad;
+  --ink:#14202a; --steel:#3b4a55; --mute:#5f6b74; --faint:#808c93;
   --line:#dde2e5; --line-2:#eceff1; --paper:#f7f7f5; --white:#fff;
   --accent:#0a8f9e; --accent-ink:#076d78; --accent-wash:#e6f3f4;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
@@ -36,6 +67,7 @@ p{margin:0 0 14px}
 
 /* ---------- photo treatment: one steel tone for every picture ---------- */
 .ph{position:relative;background:#e9ecee;overflow:hidden}
+.ph picture{display:contents}
 .ph img{width:100%;height:100%;filter:saturate(.85) contrast(1.04);mix-blend-mode:multiply}
 .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,143,158,.03),rgba(20,32,42,.04));pointer-events:none}
 
@@ -85,8 +117,8 @@ nav.main a.cta:hover .arr{transform:translateX(3px)}
 .caps li{position:relative;padding-left:16px;font-size:.98rem;font-weight:500;color:var(--steel)}
 .caps li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;background:var(--accent)}
 .btns{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:var(--r);background:var(--ink);color:#fff;text-decoration:none;font-weight:500;transition:background .2s}
-.btn:hover{background:var(--accent-ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border:1px solid var(--ink);border-radius:var(--r);background:var(--ink);color:#fff;text-decoration:none;font-weight:500;transition:background .2s}
+.btn:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
 .link-arrow{font-weight:500;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:3px;transition:border-color .2s}
 .link-arrow:hover{border-color:var(--accent)}
 .hero-ph{aspect-ratio:1/1;border:1px solid var(--line);background:#fff}
@@ -147,7 +179,7 @@ h3 .h-en{display:block;font-family:var(--mono);font-size:var(--t-xs);font-weight
 .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,auto);gap:30px 56px;counter-reset:s}
 .flow li{counter-increment:s;position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px 20px 64px;min-height:96px;transition:border-color .2s}
 .flow li:hover{border-color:#b9c4ca}
-.flow li::before{content:counter(s,decimal-leading-zero);position:absolute;left:20px;top:20px;font-family:var(--mono);font-size:var(--t-sm);font-weight:500;color:var(--faint)}
+.flow li::before{content:counter(s,decimal-leading-zero);position:absolute;left:20px;top:20px;font-family:var(--mono);font-size:var(--t-sm);font-weight:500;color:var(--mute)}
 .flow b{display:block;font-size:1.04rem;font-weight:700;letter-spacing:.04em;line-height:1.4}
 .flow span{display:block;font-size:var(--t-sm);color:var(--mute);line-height:1.5;margin-top:3px}
 .flow li.cust{border-color:var(--accent);background:var(--accent-wash)}
@@ -207,8 +239,14 @@ footer.site{background:#0d161d;color:rgba(255,255,255,.55);font-size:var(--t-sm)
 footer.site .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
 footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.06em}
 
-.reveal{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 16px;background:var(--ink);color:#fff;border-radius:var(--r);text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn .num{font-family:var(--mono);letter-spacing:.02em}
+table.eq th.qh{text-align:right}
 
 /* ---------- responsive ---------- */
 @media (max-width:1060px){
@@ -278,18 +316,20 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none;transition:none}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .skip{transition:none}
   nav.main a::after,nav.main a.cta .arr{transition:none}
   nav.main a.cta:hover .arr{transform:none}
 }
 </style>
 </head>
 <body id="top">
+<a class="skip" href="#main">跳到主要內容</a>
 
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="康晟精密有限公司 首頁">
-      <img src="assets/img/logo.png" alt="KC 康晟精密" width="36" height="36">
+      <img src="assets/img/logo-72.png" alt="KC 康晟精密" width="36" height="36">
       <span><b>康晟精密有限公司</b><small>Kang Cheng Precision Co., Ltd.</small></span>
     </a>
     <button class="menu-btn" aria-label="開啟/關閉選單" aria-expanded="false" aria-controls="nav"><span></span></button>
@@ -306,7 +346,7 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <section class="hero">
   <div class="wrap">
     <div>
@@ -318,10 +358,11 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
       </ul>
       <div class="btns">
         <a class="btn" href="#contact">聯絡我們 <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="tel:+886226883747" aria-label="撥打電話 02-2688-3747">來電 <span class="num">02-2688-3747</span></a>
         <a class="link-arrow" href="#services">營業項目</a>
       </div>
     </div>
-    <div class="ph hero-ph"><img src="assets/img/wirecut.jpg" alt="CNC線切割機" width="1111" height="1152"></div>
+    <div class="ph hero-ph"><picture><source srcset="assets/img/wirecut.webp" type="image/webp"><img src="assets/img/wirecut.jpg" alt="CNC線切割機" width="1093" height="1152" fetchpriority="high" decoding="async"></picture></div>
   </div>
 </section>
 
@@ -339,18 +380,18 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
     <div class="head reveal"><h2>公司簡介</h2><span class="h2-en">Company profile</span></div>
     <div class="about">
       <figure class="reveal">
-        <div class="ph"><img src="assets/img/storefront.jpg" alt="康晟精密 廠房外觀" width="1287" height="971" loading="lazy"></div>
+        <div class="ph"><picture><source srcset="assets/img/storefront.webp" type="image/webp"><img src="assets/img/storefront.jpg" alt="康晟精密 廠房外觀" width="1287" height="971" loading="lazy" decoding="async"></picture></div>
         <figcaption><span>新北市樹林區</span><b>1990</b></figcaption>
       </figure>
       <div class="reveal">
-        <p class="lead">本公司主要從事生產精密五金模具，1990年成立於台灣樹林區。<br>10多年來，本經營團隊一直秉持著「凝聚生產力量,團結誕生希望」的精神,以提昇自身的素質、提高產品的品質為己任，並以提供顧客優良的產品為目標，用公正合理的價格，準確無誤的交貨期，務使顧客深切的感到：本經營團隊是可以完全信任的事業合作夥伴！</p>
-        <p class="en">Kang Cheng Precision Co., Ltd. company, was established in 1990 shulin City, Taiwan, major in producing precision mold parts. Over 10 years, we believed in &#8220;Cohesion , makes strength and unite bears hope&#8217;s spirit.&#8221; To promote oneself quality, the target of providing customers with excellent products, reasonable price and accurate delivery, we make customers deeply believe that we are the completely trustful cooperator.</p>
+        <p class="lead">本公司主要從事生產精密五金模具，1990年成立於台灣樹林區。<br>三十多年來，本經營團隊一直秉持著「凝聚生產力量，團結誕生希望」的精神，以提昇自身的素質、提高產品的品質為己任，並以提供顧客優良的產品為目標，用公正合理的價格，準確無誤的交貨期，務使顧客深切的感到：本經營團隊是可以完全信任的事業合作夥伴！</p>
+        <p class="en">Kang Cheng Precision Co., Ltd. was established in 1990 in Shulin, New Taipei City, Taiwan, and specializes in precision mold parts. For over 30 years we have held to the spirit of &#8220;cohesion makes strength, unity brings hope.&#8221; By continually raising our own standards and the quality of our products, and by offering reasonable prices and reliable delivery, we aim to be a partner our customers can trust completely.</p>
         <div class="tenet" id="tenet">
           <h3>公司宗旨<span class="h-en">Tenet</span></h3>
-          <p>我們的宗旨就是秉持誠摯的態度來接待每位客戶。用合理、公正的價格及優良的產品滿足於客戶。同時，在市場上我們勇於挑戰難度較高的產品，代表著經營隊對事業的追求與自身技術的信心！</p>
+          <p>我們的宗旨就是秉持誠摯的態度來接待每位客戶，用合理、公正的價格及優良的產品滿足客戶。同時，在市場上我們勇於挑戰難度較高的產品，代表著經營團隊對事業的追求與自身技術的信心！</p>
           <p>客戶滿意就是我們所追求最大目標；能獲得客戶的信賴是我們極高的榮幸。</p>
-          <p class="en">Our tenet is to receive every customer with sincere attitude and meet customer requirements with reasonable and fair price and excellent products.</p>
-          <p class="en" style="margin:0">Customer satisfaction is our pursuit. We need customers trust on us.</p>
+          <p class="en">Our tenet is to welcome every customer sincerely and to meet their requirements with fair, reasonable prices and excellent products.</p>
+          <p class="en" style="margin:0">Customer satisfaction is our highest goal, and earning our customers&#8217; trust is our greatest honor.</p>
         </div>
       </div>
     </div>
@@ -361,10 +402,10 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
   <div class="wrap">
     <div class="head reveal"><h2>營運範圍</h2><span class="h2-en">Business items</span></div>
     <ul class="biz reveal">
-      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="1.5"/><rect x="8" y="9.5" width="8" height="5" rx=".8"/><path d="M3 10h2M19 10h2M3 14h2M19 14h2"/></svg></span><div><b>鎢鋼模具製造</b><span>Tungsten(Carbide) stell molds manufacture</span></div></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="1.5"/><rect x="8" y="9.5" width="8" height="5" rx=".8"/><path d="M3 10h2M19 10h2M3 14h2M19 14h2"/></svg></span><div><b>鎢鋼模具製造</b><span>Tungsten carbide mold manufacturing</span></div></li>
       <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z"/><circle cx="12" cy="12" r="3.2"/></svg></span><div><b>金屬零件製造</b><span>Metal parts manufacturing</span></div></li>
-      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="1.2"/><rect x="10" y="10" width="4" height="4"/><path d="M9.5 3v4M14.5 3v4M9.5 17v4M14.5 17v4M3 9.5h4M3 14.5h4M17 9.5h4M17 14.5h4"/></svg></span><div><b>半導體零組件加工</b><span>Semiconductor Parts processing</span></div></li>
-      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18" stroke-dasharray="1.5 2"/><path d="M6 6h8l2 3h4M6 18h5l3-4h6"/><circle cx="6" cy="12" r="1.6"/></svg></span><div><b>精密線割加工</b><span>Precision wire out processing</span></div></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="1.2"/><rect x="10" y="10" width="4" height="4"/><path d="M9.5 3v4M14.5 3v4M9.5 17v4M14.5 17v4M3 9.5h4M3 14.5h4M17 9.5h4M17 14.5h4"/></svg></span><div><b>半導體零組件加工</b><span>Semiconductor parts processing</span></div></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18" stroke-dasharray="1.5 2"/><path d="M6 6h8l2 3h4M6 18h5l3-4h6"/><circle cx="6" cy="12" r="1.6"/></svg></span><div><b>精密線割加工</b><span>Precision wire cut processing</span></div></li>
       <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M5.5 18.5l2.1-2.1M16.4 7.6l2.1-2.1"/><circle cx="12" cy="12" r="6.2"/></svg></span><div><b>特殊零件製造</b><span>Special parts manufacturing</span></div></li>
       <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="3.6" ry="8"/><path d="M2.5 9.5l5.8 2.5-5.8 2.5M21.5 12h-5.6"/></svg></span><div><b>光學CNC加工</b><span>Optic CNC processing</span></div></li>
     </ul>
@@ -380,43 +421,43 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
         <p>我們全力開發模具設計、開模、組模方面的技術，期待能提供客戶更迅捷、便利的服務。我們擁有精準的模組專業，可以為客戶省去模組的不便，減低失誤率，確實替客戶將生產時間縮短，有效提升產能，擴充服務價值。</p>
       </div>
       <div class="en">
-        <p>We dedicated ourselves on precision molding and earned our reputation. Due to the patronage of our vast customer base. We are able to continuously seek innovation on hardware as well as software.</p>
-        <p>We focus our efforts on the developments of design, molding ang technologies of assembly, in hoe that we are able to provide fater and better services to our customers.</p>
-        <p>We are the precision mold maker. We are here to ease the inconveniences of mold assembly and cus down the faults making sure that our customers bring up the production efficiency and shorten the production time.</p>
+        <p>We have dedicated ourselves to precision molding and earned our reputation. Thanks to the support of our broad customer base, we are able to keep innovating in both hardware and software.</p>
+        <p>We focus on developing our design, molding and assembly technologies, so that we can provide faster and better service to our customers.</p>
+        <p>As a precision mold maker, we take the hassle out of mold assembly and reduce errors, helping our customers raise production efficiency and shorten production time.</p>
       </div>
     </div>
     <div class="svc reveal">
       <article class="card" id="wirecut">
         <h3>精密線切割加工<span class="h-en">Precision Wire Cut</span></h3>
         <div class="kpi"><span class="dimv">+0.001<small>m/m</small></span><span class="dimv">R 0.025<small>m/m</small></span><span class="dimv">RA 0.3</span></div>
-        <p>本廠特別採用最先進的浸水式線割機,公差精密度達+0.00 1m/m,內R角處理可達0.025m/m,超鏡面處理表面粗度可減低至RA 0.3。</p>
-        <p class="en">We particularly adopt the most advanced oiled wire cut machine with up to + 0.001 m/m in precision, inner R angle process reaches 0.025 m/m, super mirror processing decreases surface roughness to as low as RA 0.3.</p>
+        <p>本廠特別採用最先進的浸水式線割機，公差精密度達 +0.001m/m，內R角處理可達 0.025m/m，超鏡面處理表面粗度可減低至 RA 0.3。</p>
+        <p class="en">We use advanced submerged wire cut machines with a precision of +0.001 m/m, inner corner radii down to 0.025 m/m, and super mirror finishing that brings surface roughness as low as RA 0.3.</p>
         <div class="gap"></div>
-        <div class="ph"><img src="assets/img/parts-a.jpg" alt="精密線切割加工零件" width="1180" height="953" loading="lazy"></div>
+        <div class="ph"><picture><source srcset="assets/img/parts-a.webp" type="image/webp"><img src="assets/img/parts-a.jpg" alt="精密線切割加工零件" width="1180" height="953" loading="lazy" decoding="async"></picture></div>
       </article>
       <article class="card" id="edm">
         <h3>CNC 放電加工<span class="h-en">CNC Electrical Discharge</span></h3>
         <div class="kpi"><span class="word">EDM</span></div>
-        <p>為了滿足公司的發展與客戶的需要,進一步提高產品的品質與生產效率,本公司特別 增購了高效率放電加工機。</p>
-        <p class="en">In order to satisfying customers needs, improving quality and production efficiency, we specially purchased high efficient Electrical Discharge Machine (EDM).</p>
+        <p>為了滿足公司的發展與客戶的需要，進一步提高產品的品質與生產效率，本公司特別增購了高效率放電加工機。</p>
+        <p class="en">To meet our customers&#8217; needs and further improve quality and production efficiency, we have invested in high-efficiency electrical discharge machines (EDM).</p>
         <div class="gap"></div>
-        <div class="ph"><img src="assets/img/parts-b.jpg" alt="放電加工零件" width="1177" height="833" loading="lazy"></div>
+        <div class="ph"><picture><source srcset="assets/img/parts-b.webp" type="image/webp"><img src="assets/img/parts-b.jpg" alt="放電加工零件" width="1177" height="833" loading="lazy" decoding="async"></picture></div>
       </article>
       <article class="card" id="grinder">
         <h3>高精度平面磨床<span class="h-en">High Precision Surface Grinder</span></h3>
         <div class="kpi"><span class="dimv">±0.002<small>m/m</small></span></div>
-        <p>本廠擁有平面磨床,其效率極佳、精度高,公差可達±0.002m/m。我們對技術的用 心態度,在同業中取得了舉足輕重的地位;因此本公司的產品相當受市場青睞!</p>
-        <p class="en">We have surface grinder with high efficiency and high precision capabilities, the tolerance can be up to +0.002 m/m, We take pride in being a leading position in the industry and being able to provide industry leading products to the market.</p>
+        <p>本廠擁有平面磨床，其效率極佳、精度高，公差可達 ±0.002m/m。我們對技術的用心態度，在同業中取得了舉足輕重的地位；因此本公司的產品相當受市場青睞！</p>
+        <p class="en">Our surface grinders combine high efficiency with high precision, holding tolerances of ±0.002 m/m. Our dedication to technique has earned us a leading position in the industry and strong demand for our products.</p>
         <div class="gap"></div>
-        <div class="ph"><img src="assets/img/parts-d.jpg" alt="平面研磨零件" width="613" height="513" loading="lazy"></div>
+        <div class="ph"><picture><source srcset="assets/img/parts-d.webp" type="image/webp"><img src="assets/img/parts-d.jpg" alt="平面研磨零件" width="613" height="504" loading="lazy" decoding="async"></picture></div>
       </article>
       <article class="card" id="design">
-        <h3>設計｜開模｜試模<span class="h-en">Design|Mold open|Mold test run</span></h3>
+        <h3>設計｜開模｜試模<span class="h-en">Design | Mold Opening | Test Run</span></h3>
         <div class="kpi"><span class="word">Design → Delivery</span></div>
         <p>設計工程人員，從開發、設計、組模、試模到成品完成交客戶。</p>
-        <p class="en">Design engineers and tis operations ranges from develop, design, mold assembly, mold test run to finished product delivery to customers.</p>
+        <p class="en">Our design engineers handle every stage, from development and design to mold assembly, test runs and delivery of the finished product.</p>
         <div class="gap"></div>
-        <div class="ph"><img src="assets/img/parts-c.jpg" alt="模具零件" width="668" height="526" loading="lazy"></div>
+        <div class="ph"><picture><source srcset="assets/img/parts-c.webp" type="image/webp"><img src="assets/img/parts-c.jpg" alt="模具零件" width="668" height="526" loading="lazy" decoding="async"></picture></div>
       </article>
     </div>
   </div>
@@ -427,10 +468,10 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
     <div class="head reveal"><h2>流程圖</h2><span class="h2-en">Flow Chart</span></div>
     <ol class="flow reveal">
       <li><b>繪製成品圖</b><span>Draw finished product diagram</span></li>
-      <li><b>繪製展開圖</b><span>Draw exploded view diagram</span></li>
+      <li><b>繪製展開圖</b><span>Draw development (flat pattern) diagram</span></li>
       <li><b>繪製工程簡圖</b><span>Draw engineering draft</span></li>
       <li class="cust"><b>圖面送客戶審查</b><span>Approval of diagrams by customer</span></li>
-      <li><b>正式繪製模具圖</b><span>Draw engineering diagram</span></li>
+      <li><b>正式繪製模具圖</b><span>Draw final mold drawings</span></li>
       <li><b>模具零件加工</b><span>Produce and process parts</span></li>
       <li><b>模具組立</b><span>Assemble parts</span></li>
       <li><b>試模</b><span>Test run</span></li>
@@ -446,18 +487,18 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
     <div class="head reveal"><h2>品質政策</h2><span class="h2-en">Quality policy</span></div>
     <div class="reveal" id="policy">
       <div class="values">
-        <div><b>顧客至上</b><em>Customer uppermost</em></div>
+        <div><b>顧客至上</b><em>Customer first</em></div>
         <div><b>品質第一</b><em>Quality first</em></div>
-        <div><b>追求卓越</b><em>Perfect pursuit</em></div>
-        <div><b>永續經營</b><em>Continual improving</em></div>
+        <div><b>追求卓越</b><em>Pursuit of excellence</em></div>
+        <div><b>永續經營</b><em>Continual improvement</em></div>
       </div>
-      <p class="policy-en">Customer uppermost, quality, first, perfect pursuit and continual improving.</p>
+      <p class="policy-en">Customer first, quality first, pursuit of excellence, and continual improvement.</p>
     </div>
     <div class="q-grid reveal" id="qc">
       <div><h3>品質管理<span class="h-en">Quality Control</span></h3></div>
       <div>
-        <p class="lead">我們以精益求精的態度,嚴格要求對產品品質的管制,不斷追蹤、檢討與改善,滿足 不同客戶之需求。 因為我們相信:唯有優質的產品,才能真正獲得客戶的青睞,這一直是我們努力不懈 的目標準!</p>
-        <p class="en" style="margin:0">We strive for perfection. We strictly demand the quality and continuously track, review and improve to meeting customers needs. We firmly believe that only best quality can earn customer&#8217;s trust.</p>
+        <p class="lead">我們以精益求精的態度，嚴格要求對產品品質的管制，不斷追蹤、檢討與改善，滿足不同客戶之需求。因為我們相信：唯有優質的產品，才能真正獲得客戶的青睞，這一直是我們努力不懈的目標！</p>
+        <p class="en" style="margin:0">We strive for perfection: we control quality strictly and keep tracking, reviewing and improving to meet each customer&#8217;s needs. We firmly believe that only the best quality can earn our customers&#8217; trust.</p>
       </div>
     </div>
   </div>
@@ -467,14 +508,14 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
   <div class="wrap">
     <div class="head reveal"><h2>機器設備</h2><span class="h2-en">Equipment</span></div>
     <div class="eq-photos reveal">
-      <div class="ph"><img src="assets/img/equip-1.jpg" alt="NIKON 投影機量測儀" loading="lazy"></div>
-      <div class="ph"><img src="assets/img/equip-2.jpg" alt="廠內加工設備" loading="lazy"></div>
-      <div class="ph"><img src="assets/img/equip-3.jpg" alt="表面工具顯微鏡" loading="lazy"></div>
-      <div class="ph"><img src="assets/img/equip-4.jpg" alt="高度計" loading="lazy"></div>
+      <div class="ph"><picture><source srcset="assets/img/equip-1.webp" type="image/webp"><img src="assets/img/equip-1.jpg" alt="NIKON 投影機量測儀" width="252" height="263" loading="lazy" decoding="async"></picture></div>
+      <div class="ph"><picture><source srcset="assets/img/equip-2.webp" type="image/webp"><img src="assets/img/equip-2.jpg" alt="廠內加工設備" width="558" height="263" loading="lazy" decoding="async"></picture></div>
+      <div class="ph"><picture><source srcset="assets/img/equip-3.webp" type="image/webp"><img src="assets/img/equip-3.jpg" alt="表面工具顯微鏡" width="282" height="261" loading="lazy" decoding="async"></picture></div>
+      <div class="ph"><picture><source srcset="assets/img/equip-4.webp" type="image/webp"><img src="assets/img/equip-4.jpg" alt="高度計" width="283" height="263" loading="lazy" decoding="async"></picture></div>
     </div>
     <div class="eq-wrap">
       <table class="eq reveal">
-        <thead><tr><th>設備</th><th style="text-align:right">數量</th></tr></thead>
+        <thead><tr><th scope="col">設備</th><th class="qh" scope="col">數量</th></tr></thead>
         <tbody>
           <tr><td>CNC線切割機（西部電機M75A）</td><td class="q">一台</td></tr>
           <tr><td>CNC線切割機（西部電機M50B）</td><td class="q">三台</td></tr>
@@ -489,13 +530,13 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
         </tbody>
       </table>
       <div class="exam reveal">
-        <h3>Examination Equipments:</h3>
+        <h3>檢測設備<span class="h-en">Inspection Equipment</span></h3>
         <ul>
-          <li>24V NIKON projector measuring device</li>
-          <li>12V NIKON projector measuring device</li>
-          <li>Surface tool microscope</li>
-          <li>TRIMOS TVA-600 altimeter</li>
-          <li>HEIDENHAIN METRO MT-60M altimeter</li>
+          <li>24V NIKON profile projector</li>
+          <li>12V NIKON profile projector</li>
+          <li>Toolmaker&#8217;s microscope</li>
+          <li>TRIMOS TVA-600 height gauge</li>
+          <li>HEIDENHAIN METRO MT-60M length gauge</li>
         </ul>
       </div>
     </div>
