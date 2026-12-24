@@ -2,7 +2,7 @@
 <html lang="zh-Hant-TW" class="nojs">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>康晟精密有限公司｜樹林 CNC線切割・精密模具零件加工｜Kang Cheng Precision</title>
 <meta name="description" content="康晟精密有限公司（Kang Cheng Precision），1990年成立於新北市樹林區，專營精密五金模具零件：CNC線切割、鎢鋼成型研磨、專業成型研磨、3D雕刻加工、備料銑床加工、成型放電加工。電話 02-2688-3747。">
 <link rel="canonical" href="https://www.kangcheng.com.tw/">
@@ -218,7 +218,9 @@ a{color:inherit}
 p{margin:0 0 14px}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
 .en{color:var(--mute);font-size:var(--t-sm);line-height:1.75}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+a,button{touch-action:manipulation}
+.contact :focus-visible{outline-color:#3fd0dc}
 
 /* ---------- photo treatment: one steel tone for every picture ---------- */
 .ph{position:relative;background:#e9ecee;overflow:hidden}
@@ -255,7 +257,7 @@ nav.main a.cta .arr{font-family:var(--mono);transition:transform .2s}
 nav.main a.cta:hover{background:var(--accent-ink)}
 nav.main a.cta:hover .arr{transform:translateX(3px)}
 .read-bar{position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:var(--accent);transform:scaleX(var(--p,0));transform-origin:left;pointer-events:none}
-.menu-btn{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:var(--r);background:none;cursor:pointer;align-items:center;justify-content:center}
+.menu-btn{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:var(--r);background:none;cursor:pointer;align-items:center;justify-content:center}
 .menu-btn span,.menu-btn span::before,.menu-btn span::after{content:"";display:block;width:18px;height:2px;background:var(--ink);position:relative;transition:.2s}
 .menu-btn span::before{position:absolute;top:-6px}.menu-btn span::after{position:absolute;top:6px}
 .open .menu-btn span{background:transparent}.open .menu-btn span::before{top:0;transform:rotate(45deg)}.open .menu-btn span::after{top:0;transform:rotate(-45deg)}
@@ -397,6 +399,7 @@ footer.site .mono{font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.
 
 .js .reveal{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
 .js .reveal.in{opacity:1;transform:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 16px;background:var(--ink);color:#fff;border-radius:var(--r);text-decoration:none;transition:top .2s}
 .skip:focus{top:12px}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
@@ -433,7 +436,15 @@ table.eq th.qh{text-align:right}
   nav.main .sep{display:none}
   nav.main a.cta{justify-content:center;margin-top:14px;padding:13px 16px;border-bottom:0}
 }
+/* ---------- mobile quick actions ---------- */
+.qbar{display:none}
 @media (max-width:760px){
+  .qbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(20,32,42,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.12)}
+  .qbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:var(--r);color:#fff;text-decoration:none;font-size:.95rem;font-weight:500;letter-spacing:.04em;border:1px solid rgba(255,255,255,.22)}
+  .qbar a.call{background:var(--accent-ink);border-color:var(--accent-ink)}
+  .qbar svg{width:18px;height:18px;flex:none}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+}
   .flow{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:30px}
   .flow li:nth-child(n){grid-column:1;grid-row:auto}
   .flow li:nth-child(n)::after{left:50%;top:calc(100% + 4px);transform:translateX(-50%);background:var(--faint)}
@@ -724,6 +735,12 @@ table.eq th.qh{text-align:right}
     <span>新北市樹林區三俊街90巷56弄23號 · 02-2688-3747</span>
   </div>
 </footer>
+
+<nav class="qbar" aria-label="快速聯絡">
+  <a class="call" href="tel:+886226883747"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>來電</a>
+  <a href="mailto:ch3747@ms48.hinet.net"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
+  <a href="https://maps.google.com/?cid=9571342273592910335" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>導航<span class="sr">（另開 Google 地圖）</span></a>
+</nav>
 
 <script>
 (function(){
